@@ -1,83 +1,163 @@
-*,
-html {
-    margin: 0;
-    padding: 0;
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.container {}
-
-.container-navbar {
-    background-color: rgb(168, 28, 203);
-    width: 100%;
-    height: 10vh;
+/* ================= BASE ================= */
+html, body {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
 }
 
-.ul-navbar {
-    display: flex;
-    height: 80px;
-    justify-content: center;
-    align-items: center;
+body {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(#485732);
+  color: white;
+  padding-top: 80px;
 }
 
-.li-navbar {
-    list-style-type: none;
-    padding: 15px;
-    margin: 5px;
-    color: #e0cfcf;
-    font-size: 30px;
+main {
+  flex: 1;
 }
 
-.li-navbar:hover {
-    background-color: rgb(125, 28, 132);
-    transition: .4s ease-in-out;
-    transition-delay: .2s;
-    border-radius: 8px;
+/* ================= HERO ================= */
+.hero {
+  min-height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.a-navbar {
-    color: #e0cfcf;
-    text-decoration: none;
-    font-weight: 800;
+/* ================= IMAGE ================= */
+.profile-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 3px solid white;
 }
 
-.container-content {
-    background-color: #e0cfcf;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 80vh;
+/* ================= CARD ================= */
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  max-width: 600px;
+  width: 100%;
+  transition: all 0.3s ease;
 }
 
-.a-content {
-    background-color: rgb(254, 255, 255);
-    color: black;
-    text-decoration: none;
-    font-size: 25px;
-    width: 780px;
-    height: 480px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    align-items: center;
-    box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
-    -webkit-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
-    -moz-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+.glass-card:hover {
+  transform: translateY(-10px) scale(1.02);
 }
 
-.img-content {
-    width: 50%;
-    height: 50%;
+/* ================= BUTTON ================= */
+.btn-gradient {
+  background: linear-gradient(45deg, #ff6a00, #9e4634, #f4eaa8);
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 30px;
+  transition: 0.3s;
 }
 
-.container-footer {
-    height: 10vh;
-    background-color: rgb(168, 28, 203);
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.btn-gradient:hover {
+  opacity: 0.8;
 }
 
-.h1-footer {
-    font-size: 40px;
-    color: #e0cfcf;
+/* ================= NAVBAR ================= */
+.glass-navbar {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-nav .nav-link {
+  color: #fff;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd;
+  text-shadow: 0 0 8px rgba(13, 110, 253, 0.7);
+  transform: translateY(-2px);
+}
+
+.navbar-brand i {
+  transition: all 0.3s ease;
+}
+
+.navbar-brand i:hover {
+  transform: scale(1.2) rotate(-10deg);
+  color: #0d6efd;
+}
+
+/* ================= JOURNEY CARD ================= */
+.journey-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.journey-card img,
+.journey-video {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+/* hover zoom */
+.journey-card:hover img,
+.journey-card:hover .journey-video {
+  transform: scale(1.05);
+}
+
+/* ================= OVERLAY ================= */
+.journey-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  color: white;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.journey-card:hover .journey-overlay {
+  opacity: 1;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  width: 100%;
+}
+
+.footer-glass {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-icon {
+  color: white;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+.footer-icon:hover {
+  color: #0d6efd;
+  transform: scale(1.2);
+  text-shadow: 0 0 10px rgba(13, 110, 253, 0.8);
 }

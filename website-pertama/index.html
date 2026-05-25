@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -27,9 +28,9 @@
       </a>
 
       <ul class="navbar-nav ms-auto gap-3">
-        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
     </div>
   </nav>
@@ -56,62 +57,209 @@
     </section>
 
     <!-- MEMBERS -->
+    <!-- MEMBERS SECTION -->
+   <!-- MEMBERS SECTION -->
     <section class="container py-5 text-center">
-      <h1 class="fw-bold mb-5">Our Members</h1>
+      <h1 class="fw-bold mb-3">Our Members</h1>
+      <p class="opacity-75 mb-5">Klik pada kartu anggota untuk melihat biografi lengkap ✨</p>
 
       <div class="row g-4 justify-content-center">
 
-        <!-- MEMBER -->
+        <!-- MEMBER 1 -->
         <div class="col-md-4 col-lg-3">
-          <div class="glass-card p-4 text-center">
-            <img src="photos/cnz.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
-            <h5 class="fw-bold">Avicienna Khairunnisa</h5>
-            <p>NIM 19250110</p>
+          <div class="glass-card p-4 text-center cursor-pointer h-100 d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#modalAvi" style="cursor: pointer;">
+            <div>
+              <img src="photos/cnz.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+              <h5 class="fw-bold mb-1">Avicienna Khairunnisa</h5>
+            </div>
+            <p class="opacity-50 small mb-0 mt-2">NIM 19250110</p>
           </div>
         </div>
 
+        <!-- MEMBER 2 -->
         <div class="col-md-4 col-lg-3">
-          <div class="glass-card p-4 text-center">
-            <img src="photos/ciya2.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
-            <h5 class="fw-bold">Ciara Sahda Zerlinda</h5>
-            <p>NIM 19250423</p>
+          <div class="glass-card p-4 text-center cursor-pointer h-100 d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#modalCiara" style="cursor: pointer;">
+            <div>
+              <img src="photos/ciya2.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+              <h5 class="fw-bold mb-1">Ciara Sahda Zerlinda</h5>
+            </div>
+            <p class="opacity-50 small mb-0 mt-2">NIM 19250423</p>
           </div>
         </div>
 
+        <!-- MEMBER 3 -->
         <div class="col-md-4 col-lg-3">
-          <div class="glass-card p-4 text-center">
-            <img src="photos/uum2.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
-            <h5 class="fw-bold">Dawa Dzaki</h5>
-            <p>NIM 19250497</p>
+          <div class="glass-card p-4 text-center cursor-pointer h-100 d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#modalDawa" style="cursor: pointer;">
+            <div>
+              <img src="photos/uum2.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+              <h5 class="fw-bold mb-1">Dawa Dzaki</h5>
+            </div>
+            <p class="opacity-50 small mb-0 mt-2">NIM 19250497</p>
           </div>
         </div>
 
+        <!-- MEMBER 4 -->
         <div class="col-md-4 col-lg-3">
-          <div class="glass-card p-4 text-center">
-            <img src="photos/ger.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
-            <h5 class="fw-bold">Gerry Christian Sirait</h5>
-            <p>NIM 19250517</p>
+          <div class="glass-card p-4 text-center cursor-pointer h-100 d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#modalGerry" style="cursor: pointer;">
+            <div>
+              <img src="photos/ger.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+              <h5 class="fw-bold mb-1">Gerry Christian Sirait</h5>
+            </div>
+            <p class="opacity-50 small mb-0 mt-2">NIM 19250517</p>
           </div>
         </div>
 
+        <!-- MEMBER 5 -->
         <div class="col-md-4 col-lg-3">
-          <div class="glass-card p-4 text-center">
-            <img src="photos/dik.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
-            <h5 class="fw-bold">Muhammad Rangga Alaudin</h5>
-            <p>NIM 19250087</p>
+          <div class="glass-card p-4 text-center cursor-pointer h-100 d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#modalRangga" style="cursor: pointer;">
+            <div>
+              <img src="photos/dik.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+              <h5 class="fw-bold mb-1">Muhammad Rangga Alaudin</h5>
+            </div>
+            <p class="opacity-50 small mb-0 mt-2">NIM 19250087</p>
           </div>
         </div>
 
+        <!-- MEMBER 6 -->
         <div class="col-md-4 col-lg-3">
-          <div class="glass-card p-4 text-center">
-            <img src="photos/ayam.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
-            <h5 class="fw-bold">Muhammad Hisyam Alief</h5>
-            <p>NIM 19251773</p>
+          <div class="glass-card p-4 text-center cursor-pointer h-100 d-flex flex-column justify-content-between" data-bs-toggle="modal" data-bs-target="#modalHisyam" style="cursor: pointer;">
+            <div>
+              <img src="photos/ayam.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+              <h5 class="fw-bold mb-1">Muhammad Hisyam Alief</h5>
+            </div>
+            <p class="opacity-50 small mb-0 mt-2">NIM 19251773</p>
           </div>
         </div>
 
       </div>
     </section>
+
+    <!-- ================= MODAL POP-UP BIOGRAFI ================= -->
+
+    <!-- MODAL AVI -->
+    <div class="modal fade" id="modalAvi" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="glass-card p-4 text-center mx-auto border border-white border-opacity-10">
+          <div class="d-flex justify-content-end">
+            <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="modal"
+              aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="photos/cnz.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+            <h4 class="fw-bold mb-1">Avicienna Khairunnisa</h4>
+            <p class="text-info mb-3">NIM 19250110</p>
+            <p class="opacity-75 small">
+             Anggota tim paling sibuk yang selalu ceria dan penuh energi positif. Selain sibuk urusan kuliah, dia yang paling semangat kalau diajak nyusun rencana jalan-jalan atau liburan bareng tim.
+              Prinsipnya simpel: nongkrong harus jalan, codingan harus kelar! </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL CIARA -->
+    <div class="modal fade" id="modalCiara" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="glass-card p-4 text-center mx-auto border border-white border-opacity-10">
+          <div class="d-flex justify-content-end">
+            <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="modal"
+              aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="photos/ciya2.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+            <h4 class="fw-bold mb-1">Ciara Sahda Zerlinda</h4>
+            <p class="text-info mb-3">NIM 19250423</p>
+            <p class="opacity-75 small">
+              Si desainer andalan kelompok yang estetik abis. Punya hobi *traveling* dan selalu punya stok rekomendasi
+              tempat nongkrong atau kafe baru yang seru buat tempat nugas bareng.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL DAWA -->
+    <div class="modal fade" id="modalDawa" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="glass-card p-4 text-center mx-auto border border-white border-opacity-10">
+          <div class="d-flex justify-content-end">
+            <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="modal"
+              aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="photos/uum2.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+            <h4 class="fw-bold mb-1">Dawa Dzaki</h4>
+            <p class="text-info mb-3">NIM 19250497</p>
+            <p class="opacity-75 small">
+              Si paling kuat begadang demi beresin tugas kelompok. Anaknya rame dan hobi banget nongki-nongki asik.
+              Walaupun kadang suka rese dan jail, tapi dia tetap andalan tim untuk design yang selalu cekatan kalau
+              masalah ngerjain tugas! </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL GERRY -->
+    <div class="modal fade" id="modalGerry" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="glass-card p-4 text-center mx-auto border border-white border-opacity-10">
+          <div class="d-flex justify-content-end">
+            <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="modal"
+              aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="photos/ger.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+            <h4 class="fw-bold mb-1">Gerry Christian Sirait</h4>
+            <p class="text-info mb-3">NIM 19250517</p>
+            <p class="opacity-75 small">
+              Kelihatannya pendiam di kelas, tapi sekalinya ngomong atau ngeluarin celetukan langsung bikin sekelompok
+              ketawa. Ahli dalam urusan dokumentasi tugas kelompok.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL RANGGA -->
+    <div class="modal fade" id="modalRangga" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="glass-card p-4 text-center mx-auto border border-white border-opacity-10">
+          <div class="d-flex justify-content-end">
+            <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="modal"
+              aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="photos/dik.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+            <h4 class="fw-bold mb-1">Muhammad Rangga Alaudin</h4>
+            <p class="text-info mb-3">NIM 19250087</p>
+            <p class="opacity-75 small">
+              Manusia sibuk dengan dua pilar kehidupan: bucin, dan nugas. Walaupun kadang terlihat agak awkward, dia
+              adalah andalan tim yang selalu gerak cepat dan cekatan setiap kali dapet bagian kerjaan kampus.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL HISYAM -->
+    <div class="modal fade" id="modalHisyam" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="glass-card p-4 text-center mx-auto border border-white border-opacity-10">
+          <div class="d-flex justify-content-end">
+            <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="modal"
+              aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="photos/ayam.jpeg" class="img-fluid mb-3 rounded-circle profile-img">
+            <h4 class="fw-bold mb-1">Muhammad Hisyam Alief</h4>
+            <p class="text-info mb-3">NIM 19251773</p>
+            <p class="opacity-75 small">
+              Suka dengerin musik sambil ngoding. Kalau proyeknya lagi pusing atau dapet error, biasanya langsung
+              *healing* cari jajanan manis atau boba buat balikin mood nugasnya.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- JOURNEY -->
     <section class="container py-5">
@@ -211,5 +359,8 @@
     </p>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>
